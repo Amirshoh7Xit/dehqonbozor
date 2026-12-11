@@ -1,0 +1,14 @@
+{
+  "name": "dehqonbozor",
+  "private": true,
+  "description": "Fermer ↔ Xaridor to'g'ridan-to'g'ri marketplace",
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "node scripts/dev.js",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "test:api": "npm --prefix backend run test:api",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  }
+}
